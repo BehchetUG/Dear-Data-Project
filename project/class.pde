@@ -71,9 +71,32 @@ void display(){
 
 // draw the petal
 
-//void drawPetal
+void drawPetal(int minutes, float petalAngle, color petalColour){
+  float petalSize = map(minutes,20,240,22,58);
+  
+  pushMatrix();
+  rotate(petalAngle);
+  
+  fill(petalColour);
+  noStroke();
+  ellipse(0, -petalSize/2, 19, petalSize);
+  
+  popMatrix();
+}
+
+
   
  boolean isHovered() {
-   return dist(mouseX, mouseY, cx, cy);
+   return dist(mouseX, mouseY, cx, cy) < 65;
  }
  
+ String formatTime(int totalMinutes){
+   int hours = totalMinutes / 60;
+   int mins = totalMinutes % 60;
+   
+   if (hours > 0) {
+     return hours + 'h' + mins + "m";
+   } else{
+     return mins + "m";
+   }
+ }

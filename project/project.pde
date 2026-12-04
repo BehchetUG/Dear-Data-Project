@@ -10,6 +10,7 @@ String[] appNames = {"Spotify", "Instagram", "Tiktok", "YouTube", "Whatsapp"};
 float[] keyY = {220, 320, 420, 520, 620};
 
 int[][] minutes = {
+  
     // Week 1
     {90, 30, 100, 100, 20},
     {75, 40, 105, 85, 25},
@@ -89,6 +90,14 @@ void setup()
   flowers = new Flower[minutes.length];
   
   // Week 1 drawing of flowers
+  
+  monday1 = new Flower(0,100,300,minutes[0]);
+  tuesday1 = new Flower(1,260,300,minutes[1]);
+  wednesday1 = new Flower(2,420,300,minutes[2]);
+  thursday1 = new Flower(3,580,300,minutes[3]);
+  friday1 = new Flower(4,740,300, minutes[4]);
+  saturday1 = new Flower(5, 900, 300, minutes[5]);
+  sunday1 = new Flower(6,1060,300,minutes[6]);
   
   // Week 2 drawing of flowers
   
@@ -781,59 +790,103 @@ void DrawWhatsApp(float x, float y)
 
 void drawKey()
 {
-  fill(0);
-  textSize(24);
-  textAlign(CENTER);
-  text("Key", 1045, 120);
+  
   textAlign(LEFT);
-
-  // Spotify
-  DrawSpotify(960, 220);
-  fill(30);
-  textSize(20);
-  text("Spotify", 1010, 215);
-  fill(128);
-  textSize(16);
-  text("week: 13h 10m", 1010, 245);
-
-  // Instagram
-  DrawIG(960, 320);
-  fill(30);
-  textSize(20);
-  text("Instagram", 1010, 315);
-  fill(128);
-  textSize(16);
-  text("week: 7h 05m", 1010, 345);
-
-  // TikTok
-  DrawTT(960, 420);
-  fill(30);
-  textSize(20);
-  text("TikTok", 1010, 415);
-  fill(128);
-  textSize(16);
-  text("week: 14h 15m", 1010, 445);
-
-  // YouTube
-  DrawYT(960, 520);
-  fill(30);
-  textSize(20);
-  text("YouTube", 1010, 515);
-  fill(128);
-  textSize(16);
-  text("week: 16h 35m", 1010, 545);
-
-  // WhatsApp
-  DrawWhatsApp(960, 620);
-  fill(30);
-  textSize(20);
-  text("WhatsApp", 1010, 615);
-  fill(128);
-  textSize(16);
-  text("week: 4h 05m", 1010, 645);
-
-  // Whole week
+  textSize(18);
   fill(0);
-  // textSize(20);
-  text("Whole week: 55h 10m", 940, 700);
+  text("Key:", 50, 125);
+  
+  // Spotify
+  
+  fill(appColours[0]);
+  noStroke();
+  circle(120,120,22);
+  fill(0);
+  text("Spotify",140,126);
+  
+  // Instagram
+  
+  fill(appColours[1]);
+  circle(340,120,22);
+  fill(0);
+  text("Instagram",360,126);
+  
+  // TikTok
+  
+  fill(appColours[2]);
+  circle(560,120,22);
+  fill(0);
+  text("TikTok",580,126);
+  
+  // YouTube
+  
+  fill(appColours[3]);
+  circle(760,120,22);
+  fill(0);
+  text("YouTube",780,126);
+  
+  // WhatsApp
+  
+  fill(appColours[4]);
+  circle(970,120,22);
+  fill(0);
+  text("WhatsApp",990,126);
 }
+
+  
+//  fill(0);
+//  textSize(24);
+//  textAlign(CENTER);
+//  text("Key", 1045, 120);
+//  textAlign(LEFT);
+
+//  // Spotify
+//  DrawSpotify(960, 220);
+//  fill(30);
+//  textSize(20);
+//  text("Spotify", 1010, 215);
+//  fill(128);
+//  textSize(16);
+//  text("week: 13h 10m", 1010, 245);
+
+//  // Instagram
+//  DrawIG(960, 320);
+//  fill(30);
+//  textSize(20);
+//  text("Instagram", 1010, 315);
+//  fill(128);
+//  textSize(16);
+//  text("week: 7h 05m", 1010, 345);
+
+//  // TikTok
+//  DrawTT(960, 420);
+//  fill(30);
+//  textSize(20);
+//  text("TikTok", 1010, 415);
+//  fill(128);
+//  textSize(16);
+//  text("week: 14h 15m", 1010, 445);
+
+//  // YouTube
+//  DrawYT(960, 520);
+//  fill(30);
+//  textSize(20);
+//  text("YouTube", 1010, 515);
+//  fill(128);
+//  textSize(16);
+//  text("week: 16h 35m", 1010, 545);
+
+//  // WhatsApp
+//  DrawWhatsApp(960, 620);
+//  fill(30);
+//  textSize(20);
+//  text("WhatsApp", 1010, 615);
+//  fill(128);
+//  textSize(16);
+//  text("week: 4h 05m", 1010, 645);
+
+//  // Whole week
+//  fill(0);
+//  // textSize(20);
+//  text("Whole week: 55h 10m", 940, 700);
+//}
