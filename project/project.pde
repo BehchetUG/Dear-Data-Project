@@ -1,46 +1,144 @@
-//float[] rowY = {60,150,250,350,450,550,650};
-
-//String[] days = {"Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"};
-
-//String[] totals = {"5 hrs 40 mins", "5 hrs 30 mins", "7 hrs 50 mins", "6 hrs 30 mins", "8 hrs 20 mins", "9 hrs 50 mins", "11 hrs 30 mins"};
-
-//float[] appXvalues = {160, 253, 350, 437, 520}; Getting ready to optimize using for loops and arrays
-
-// Need to optimize this as I've written too much repeated lines of code
-
-
 float x = 1050;
 float y = 120;
+float MAX_SPEED = 0.05;
+float MIN_Speed = 0.04;
 
 String[] appNames = {"Spotify", "Instagram", "Tiktok", "YouTube", "Whatsapp"};
 
-String[] weeklyTimes = {"week: 13h 10m", "week: 7h 05m", "week: 14h 00m", "week: 15 25m", "week: 3h 50m"};
+// String[] weeklyTimes = {"week: 13h 10m", "week: 7h 05m", "week: 14h 00m", "week: 15 25m", "week: 3h 50m"};
 
 float[] keyY = {220, 320, 420, 520, 620};
+
+int[][] minutes = {
+    // Week 1
+    {90, 30, 100, 100, 20},
+    {75, 40, 105, 85, 25},
+    {100, 60, 120, 150, 40},
+    {120, 60, 95, 90, 25},
+    {130, 60, 110, 160, 40},
+    {125, 80, 150, 190, 45},
+    {150, 95, 175, 220, 50},
+
+    // Week 2
+    {65, 25,  70, 80, 20},
+    {75, 35,  85, 90, 25},
+    {90, 50, 100, 120, 30},
+    {120, 70, 130, 160, 40},
+    {105, 55, 110, 135, 35},
+    {130, 75, 150, 180, 45},
+    {150, 95, 180, 210, 55},
+
+    // Week 3
+    {80, 35, 85, 105, 25},
+    {95, 45, 105, 125, 30},
+    {140, 80, 160, 200, 50},
+    {170, 100, 200, 240, 60},
+    {105, 55, 115, 140, 35},
+    {155, 90, 180, 220, 55},
+    {125, 65, 145, 180, 45}
+};
+
+color[] appColours = {
+  color(27,242,50),
+  color(230,30,245),
+  color(0),
+  color(255,0,0),
+  color(37,210,101)
+};
+
+Flowers[] flowers;
+
+// Flowers for Week 1
+
+Flower monday1;
+Flower tuesday1;
+Flower wednesday1;
+Flower thursday1;
+Flower friday1;
+Flower saturday1;
+Flower sunday1;
+
+// Flowers for Week 2
+
+Flower monday2;
+Flower tuesday2;
+Flower wednesday2;
+Flower thursday2;
+Flower friday2;
+Flower saturday2;
+Flower sunday2;
+
+
+// Flowers for Week 3
+
+Flower monday3;
+Flower tuesday3;
+Flower wednesday3;
+Flower thursday3;
+Flower friday3;
+Flower saturday3;
+Flower sunday3;
 
 void setup()
 
 {
 
   size(1200, 1000);
-  //DrawSpotify();
-  //DrawYT();
-  //DrawTT();
-  //DrawYT();
-  //DrawWhatsApp();
   textSize(18);
+  
+  flowers = new Flower[minutes.length];
+  
+  // Week 1 drawing of flowers
+  
+  // Week 2 drawing of flowers
+  
+  // Week 3 drawing of flowers
+  
+  // Week 1 setting flower speeds
+  
+  monday1.setSpeed();
+  tuesday1.setSpeed();
+  wednesday1.setSpeed();
+  thursday1.setSpeed();
+  friday1.setSpeed();
+  saturday1.setSpeed();
+  sunday1.setSpeed();
+  
+  // Week 2 setting flower speeds
+  
+  monday2.setSpeed();
+  tuesday2.setSpeed();
+  wednesday2.setSpeed();
+  thursday2.setSpeed();
+  friday2.setSpeed();
+  saturday2.setSpeed();
+  sunday2.setSpeed();
+  
+  // Week 3 setting flower speeds
+  
+  monday3.setSpeed();
+  tuesday3.setSpeed();
+  wednesday3.setSpeed();
+  thursday3.setSpeed();
+  friday3.setSpeed();
+  saturday3.setSpeed();
+  sunday3.setSpeed();
+  
 }
 
-void draw()
+void draw() // - Finish this off 
 
 {
   background(255, 183, 238);
   pushStyle();
   textSize(30);
   textAlign(LEFT);
+  text("Title: My screen time over three weeks", 50, 40);
   text("Title: A week of my screen time", 50, 40);
   textSize(20);
+  text("Each flower represents one day. Each petal represents a day", 50, 75);
   text("Each shape = one app. The bigger the size of shape, means the more time I spent on it", 55, 70);
+  //drawKey();
   popStyle();
 
   // Days times
