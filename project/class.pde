@@ -6,7 +6,7 @@ class Flower {
   float cx, cy;
   int total;
   
- Flower(int day, float cx, float xy, int[] mins) {
+ Flower(int day, float cx, float cy, int[] mins) {
    this.day = day;
    this.cx = cx;
    this.cy = cy;
@@ -21,7 +21,7 @@ class Flower {
  
  void setSpeed() {
    
-   speed = map(total, 260, 770, MIN_speed, MAX_SPEED);
+   speed = map(total, 260, 770, MIN_Speed, MAX_Speed);
  }
  
  void update() {
@@ -100,3 +100,4 @@ void drawPetal(int minutes, float petalAngle, color petalColour){
      return mins + "m";
    }
  }
+}
