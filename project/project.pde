@@ -84,7 +84,7 @@ void setup()
 
 {
 
-  size(1200, 1000);
+  size(1500, 1000);
   textSize(18);
   
   flowers = new Flower[minutes.length];
@@ -887,7 +887,7 @@ sunday3.display();
 //  popStyle();
 //}
 
-void drawKey()
+void drawKey() // Finish drawing key
 {
   
   textAlign(LEFT);
