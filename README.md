@@ -12,4 +12,6 @@ These data points will be displayed in an unique, creative way that shows the pr
 
 After finishing the first 35 data points and submitting it. I have now begun collecting my 100 data points in the span of three weeks.
 
-To represent the 100 data points, my plan is to make it around some flower petals. I believe this will make it look aesthetically pleasing. I will also make a function that as the User hovers over each petal, it will display the app name and its screen time on that day.
+To represent the 100 data points, my plan is to make it around some flower petals. I believe this will make it look aesthetically pleasing. I will also make a feature, that as the User hovers over each petal, it will display the app's screen time on that day.
+
+I have fully finished this project on 8th of December 2026. It had taken me nearly 2 months to collect data and finalize the code to my standard.
